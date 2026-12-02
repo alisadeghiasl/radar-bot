@@ -1,0 +1,5 @@
+# هر خط: نام|آدرس فید یا آدرس سایت (اگر آدرس سایت باشد، فید خودکار پیدا می‌شود)
+مهر|https://www.mehrnews.com/rss
+فارس|https://www.farsnews.ir
+تسنیم|https://www.tasnimnews.com
+ایسنا|https://www.isna.ir
